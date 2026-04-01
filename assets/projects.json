@@ -1,0 +1,25 @@
+{
+  "projects": [
+    {
+      "title": "Project One",
+      "description": "A brief description of Project One.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "liveDemo": "https://example.com/project-one",
+      "repository": "https://github.com/username/project-one"
+    },
+    {
+      "title": "Project Two",
+      "description": "A brief description of Project Two.",
+      "technologies": ["React", "Node.js"],
+      "liveDemo": "https://example.com/project-two",
+      "repository": "https://github.com/username/project-two"
+    },
+    {
+      "title": "Project Three",
+      "description": "A brief description of Project Three.",
+      "technologies": ["Python", "Flask"],
+      "liveDemo": "https://example.com/project-three",
+      "repository": "https://github.com/username/project-three"
+    }
+  ]
+}
